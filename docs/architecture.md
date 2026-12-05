@@ -4,6 +4,8 @@
 
 A stop-loss with a **time condition**: sell only if price stays past the line for N seconds. Enforcing that on-chain needs a clock, so the clock and the watcher live on Reactive Network (Omni), and the money and the final checks live on Unichain.
 
+Live addresses for every component: [deployments.md](deployments.md).
+
 ## Components
 
 ```mermaid

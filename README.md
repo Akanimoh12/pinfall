@@ -30,15 +30,19 @@
 <!-- CONTRACTS:START -->
 | Contract | Chain | Address | What it does |
 |---|---|---|---|
-| PinfallBook | Unichain Sepolia | _run `make deploy`_ | Holds stops, arms / disarms, sells after the count |
-| PinfallReactive | Reactive Lasna | _run `make deploy`_ | Watches the pool, counts on cron, calls the book |
-| Ringmaster | Unichain Sepolia | _run `make deploy`_ | Arena: makes wicks and crashes on the demo pool |
-| PinfallFaucet | Unichain Sepolia | _run `make deploy`_ | Free mWETH + mUSDC, once an hour |
-| mWETH / mUSDC | Unichain Sepolia | _run `make deploy`_ | Test tokens |
+| PinfallBook | Unichain Sepolia | [`0xE2953D68557012Ac9bEa6af41A1815C7f58B07B3`](https://sepolia.uniscan.xyz/address/0xE2953D68557012Ac9bEa6af41A1815C7f58B07B3) | Holds stops, arms / disarms, sells after the count |
+| PinfallReactive | Reactive Lasna | [`0xbA7C987537E1F7872bc4E7f856921CFe10389c20`](https://lasna.reactscan.net/address/0xbA7C987537E1F7872bc4E7f856921CFe10389c20) | Watches the pool, counts on cron, calls the book |
+| Ringmaster | Unichain Sepolia | [`0xDFf679861e79aA25ed808e9d1855C8e3c2F74490`](https://sepolia.uniscan.xyz/address/0xDFf679861e79aA25ed808e9d1855C8e3c2F74490) | Arena: makes wicks and crashes on the demo pool |
+| PinfallFaucet | Unichain Sepolia | [`0x18f84614c4D65b98003284acFFdadFD0D890E7c8`](https://sepolia.uniscan.xyz/address/0x18f84614c4D65b98003284acFFdadFD0D890E7c8) | Free mWETH + mUSDC, once an hour |
+| mWETH | Unichain Sepolia | [`0x1419983438564d4f7c713c752BC1772C5a7cE8de`](https://sepolia.uniscan.xyz/address/0x1419983438564d4f7c713c752BC1772C5a7cE8de) | Test token |
+| mUSDC | Unichain Sepolia | [`0x00bA15D8b9C2F1F80f683d420998768d916F1da1`](https://sepolia.uniscan.xyz/address/0x00bA15D8b9C2F1F80f683d420998768d916F1da1) | Test token |
 | PoolManager (Uniswap v4) | Unichain Sepolia | [`0x00B036B58a818B1BC34d502D3fE730Db729e62AC`](https://sepolia.uniscan.xyz/address/0x00B036B58a818B1BC34d502D3fE730Db729e62AC) | Official v4 singleton |
+| Pool ID | Unichain Sepolia | `0x315fd2ba9dce0ee57640b1d4cf70ed303ce3688d66913f4d9027f15ed78d4df3` | mWETH / mUSDC · 0.30% · tick spacing 60 |
 <!-- CONTRACTS:END -->
 
 > This table fills itself in: `make deploy` runs `scripts/sync-deployments.mjs`, which writes the addresses here and into the app.
+>
+> Full record (deploy transactions, pool settings, funding and cron notes): **[docs/deployments.md](docs/deployments.md)**.
 
 ### Proof of the full loop (fill after your demo run)
 
