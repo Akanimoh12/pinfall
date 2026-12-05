@@ -1,0 +1,23 @@
+{
+  "deployed": true,
+  "unichain": {
+    "chainId": 31337,
+    "poolManager": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "callbackProxy": "0x00000000000000000000000000000000000Ca11b",
+    "mWETH": "0x95401dc811bb5740090279Ba06cfA8fcF6113778",
+    "mUSDC": "0x998abeb3E57409262aE5b751f60747921B33613E",
+    "wethIsToken0": true,
+    "poolId": "0x36073f8ae7f8fe3328ae5642889a6c57a9f0f73b7590a44621489eb309dca00c",
+    "fee": 3000,
+    "tickSpacing": 60,
+    "homeSqrtPriceX96": "4339505179874779489431521786241",
+    "faucet": "0x36C02dA8a0983159322a80FFE9F24b1acfF8B570",
+    "ringmaster": "0x1291Be112d480055DaFd8a610b7d1e203891C274",
+    "book": "0xCD8a1C3ba11CF5ECfa6267617243239504a98d90",
+    "deployBlock": 25
+  },
+  "lasna": {
+    "chainId": 31337,
+    "reactive": "0x82e01223d51Eb87e16A03E24687EDF0F294da6f1"
+  }
+}

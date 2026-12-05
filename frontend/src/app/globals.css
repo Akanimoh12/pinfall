@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { background: #140D09; }
+body { @apply bg-ink text-cream font-sans antialiased; }
+::selection { background: #E39A5B; color: #140D09; }
+.kicker { @apply font-mono text-[13px] tracking-[0.14em] text-copper uppercase; }
+.h-display { @apply font-display uppercase leading-[0.95]; }
+.btn { @apply inline-flex items-center justify-center rounded-full font-bold transition-transform duration-200 hover:-translate-y-0.5 disabled:opacity-50 disabled:hover:translate-y-0 disabled:cursor-not-allowed; }
+.btn-copper { @apply btn bg-copper text-ink; }
+.btn-cream { @apply btn bg-cream text-ink; }
+.btn-ghost { @apply btn border-[1.5px] border-[#4A3526] text-cream font-semibold; }
+.card { @apply rounded-3xl border border-line bg-panel; }
+input:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid #E39A5B; outline-offset: 2px; }
