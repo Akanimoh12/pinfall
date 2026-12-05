@@ -6,8 +6,8 @@
 <p align="center">Wicks don't count. One. Two. Three.</p>
 
 <p align="center">
-  <b><a href="https://YOUR-SITE.vercel.app">Live app</a></b> ·
-  <b><a href="https://youtu.be/YOUR_VIDEO">Demo video</a></b> ·
+  <b><a href="https://pinfall-omega.vercel.app">Live app</a></b> ·
+  <b><a href="https://youtu.be/deUYYEH7qOk">Demo video</a></b> ·
   <b><a href="docs/pitch-deck.pptx">Pitch deck</a></b> ·
   <b><a href="docs/architecture.md">Architecture</a></b> ·
   <b><a href="docs/demo-script.md">Demo script</a></b>
@@ -15,8 +15,8 @@
 
 | | |
 |---|---|
-| **Live app** | https://YOUR-SITE.vercel.app |
-| **Demo video (YouTube)** | https://youtu.be/YOUR_VIDEO |
+| **Live app** | https://pinfall-omega.vercel.app |
+| **Demo video (YouTube)** | https://youtu.be/deUYYEH7qOk |
 | **Pitch deck** | [docs/pitch-deck.pptx](docs/pitch-deck.pptx) |
 | **Networks** | Unichain Sepolia (1301) · Reactive Lasna / Omni (5318007) |
 | **Built for** | Reactive Omni Buildathon · track *Every Second Counts* |
@@ -145,7 +145,7 @@ The Arena also has an offline **Replay** that runs without a wallet.
 Needs: Foundry, Node 20+, git.
 
 ```bash
-git clone --recursive https://github.com/YOUR_HANDLE/pinfall && cd pinfall
+git clone --recursive https://github.com/Akanimoh12/pinfall && cd pinfall
 make install          # submodules + web deps
 make test             # 10 end-to-end tests (real v4 PoolManager, simulated Reactive relay)
 make web              # http://localhost:3000
