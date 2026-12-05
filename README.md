@@ -44,16 +44,19 @@
 >
 > Full record (deploy transactions, pool settings, funding and cron notes): **[docs/deployments.md](docs/deployments.md)**.
 
-### Proof of the full loop (fill after your demo run)
+### Proof of the full loop
+
+Stop #1, run by `node scripts/smoke.mjs` on 2026-12-05: sell 1 mWETH if it stays under $2,910 for 3s, floor $2,400. The pool crashed 8% to $2,760, the stop armed 2 blocks later and sold 5 blocks after that.
 
 | Step | Chain | Transaction |
 |---|---|---|
-| Stop placed (`StopPlaced`) | Unichain Sepolia | `0x…` |
-| Pool crashed (`Ringmaster.drop`) | Unichain Sepolia | `0x…` |
-| Reactive saw it and asked to arm | Reactive Lasna | `0x…` |
-| Count starts (`Armed`, callback) | Unichain Sepolia | `0x…` |
-| Count done, sold (`Pinned`, callback) | Unichain Sepolia | `0x…` |
-| A wick, kicked out (`KickedOut`, callback) | Unichain Sepolia | `0x…` |
+| Stop placed (`StopPlaced`) | Unichain Sepolia | [`0xebc54485…e602`](https://sepolia.uniscan.xyz/tx/0xebc5448530ffd6eb8ca2fe42244a0c6bcee3ab43df31f784463ae438a68ee602) |
+| Pool crashed 8% (`Ringmaster.drop`) | Unichain Sepolia | [`0xd7b98c57…ef04`](https://sepolia.uniscan.xyz/tx/0xd7b98c57a9b72a276ff5ad45f350bc4c4ad8da731dd6e0118ff4779d2484ef04) |
+| Reactive saw the Swap and requested `arm` | Reactive Lasna | [`0x739c6bed…aa13`](https://lasna.reactscan.net/tx/0x739c6bed65e0a982af2335a83e946e30b76e1c7900f00b7e3590b945a10eaa13) |
+| Count starts (`Armed`, via callback proxy) | Unichain Sepolia | [`0xa678d7ba…25f8`](https://sepolia.uniscan.xyz/tx/0xa678d7ba53cd3fc04bda69ddf4d7b9e3125f39fe820a91d359b5a15d8d1825f8) |
+| Cron reached the count, Reactive requested `fire` | Reactive Lasna | [`0xe515e116…3bb2`](https://lasna.reactscan.net/tx/0xe515e11658c2bcd3423a146916c228c48d5f585be01998ddb80e5bef973a3bb2) |
+| Count done, sold (`Pinned`, via callback proxy) | Unichain Sepolia | [`0x3db0fe8d…9833`](https://sepolia.uniscan.xyz/tx/0x3db0fe8d69d975ad71188747bd1393e97956b4e00695de2fff37dd90d04d9833) |
+| A wick, kicked out (`KickedOut`, callback) | Unichain Sepolia | _record from the Arena's "Throw a wick"_ |
 
 ---
 
