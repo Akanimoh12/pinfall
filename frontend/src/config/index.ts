@@ -1,11 +1,11 @@
 import { http, createConfig, injected } from "wagmi";
 import { foundry, unichainSepolia } from "viem/chains";
-import { defineChain, type Address, type Hex } from "viem";
+import { defineChain, type Address, type Chain, type Hex } from "viem";
 import raw from "./deployments.json";
 
 /** Local Anvil (31337) for development, Unichain Sepolia (1301) otherwise. Follows deployments.json. */
 export const isLocal = raw.unichain.chainId === foundry.id;
-export const chain = isLocal ? foundry : unichainSepolia;
+export const chain: Chain = isLocal ? foundry : unichainSepolia;
 
 export const lasna = defineChain({
   id: 5318007,
