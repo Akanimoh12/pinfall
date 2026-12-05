@@ -56,8 +56,9 @@ export default function Match({ params }: { params: Promise<{ id: string }> }) {
         if (lastBlock.current < pool.deployBlock) lastBlock.current = pool.deployBlock;
       }
       const found: Ev[] = [];
-      for (let from = lastBlock.current; from <= latest && !stop; from += 5000n) {
-        const to = from + 4999n > latest ? latest : from + 4999n;
+      // Unichain's public RPC rejects eth_getLogs ranges over 1,000 blocks.
+      for (let from = lastBlock.current; from <= latest && !stop; from += 1000n) {
+        const to = from + 999n > latest ? latest : from + 999n;
         const logs: Log[] = await client!.request({
           method: "eth_getLogs",
           params: [{ address: addr.book, fromBlock: `0x${from.toString(16)}`, toBlock: `0x${to.toString(16)}`, topics: [null, idTopic] }],
